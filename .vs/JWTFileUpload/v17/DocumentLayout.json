@@ -1,0 +1,462 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Asus\\Desktop\\Backend App\\JWTFileUpload\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{119F3EDB-87F4-4136-A63D-8E06A88BA3DF}|JWTFileUpload\\JWTFileUpload.csproj|c:\\users\\asus\\desktop\\backend app\\jwtfileupload\\jwtfileupload\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{119F3EDB-87F4-4136-A63D-8E06A88BA3DF}|JWTFileUpload\\JWTFileUpload.csproj|solutionrelative:jwtfileupload\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{119F3EDB-87F4-4136-A63D-8E06A88BA3DF}|JWTFileUpload\\JWTFileUpload.csproj|c:\\users\\asus\\desktop\\backend app\\jwtfileupload\\jwtfileupload\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{119F3EDB-87F4-4136-A63D-8E06A88BA3DF}|JWTFileUpload\\JWTFileUpload.csproj|solutionrelative:jwtfileupload\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4CD09FC-7590-4528-9EEA-37C42D02C33C}|MvCTest\\MvCTest.csproj|c:\\users\\asus\\desktop\\backend app\\jwtfileupload\\mvctest\\views\\books\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A4CD09FC-7590-4528-9EEA-37C42D02C33C}|MvCTest\\MvCTest.csproj|solutionrelative:mvctest\\views\\books\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4CD09FC-7590-4528-9EEA-37C42D02C33C}|MvCTest\\MvCTest.csproj|c:\\users\\asus\\desktop\\backend app\\jwtfileupload\\mvctest\\views\\books\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A4CD09FC-7590-4528-9EEA-37C42D02C33C}|MvCTest\\MvCTest.csproj|solutionrelative:mvctest\\views\\books\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{119F3EDB-87F4-4136-A63D-8E06A88BA3DF}|JWTFileUpload\\JWTFileUpload.csproj|c:\\users\\asus\\desktop\\backend app\\jwtfileupload\\jwtfileupload\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{119F3EDB-87F4-4136-A63D-8E06A88BA3DF}|JWTFileUpload\\JWTFileUpload.csproj|solutionrelative:jwtfileupload\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{119F3EDB-87F4-4136-A63D-8E06A88BA3DF}|JWTFileUpload\\JWTFileUpload.csproj|c:\\users\\asus\\desktop\\backend app\\jwtfileupload\\jwtfileupload\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{119F3EDB-87F4-4136-A63D-8E06A88BA3DF}|JWTFileUpload\\JWTFileUpload.csproj|solutionrelative:jwtfileupload\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{119F3EDB-87F4-4136-A63D-8E06A88BA3DF}|JWTFileUpload\\JWTFileUpload.csproj|c:\\users\\asus\\desktop\\backend app\\jwtfileupload\\jwtfileupload\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{119F3EDB-87F4-4136-A63D-8E06A88BA3DF}|JWTFileUpload\\JWTFileUpload.csproj|solutionrelative:jwtfileupload\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{119F3EDB-87F4-4136-A63D-8E06A88BA3DF}|JWTFileUpload\\JWTFileUpload.csproj|c:\\users\\asus\\desktop\\backend app\\jwtfileupload\\jwtfileupload\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{119F3EDB-87F4-4136-A63D-8E06A88BA3DF}|JWTFileUpload\\JWTFileUpload.csproj|solutionrelative:jwtfileupload\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{119F3EDB-87F4-4136-A63D-8E06A88BA3DF}|JWTFileUpload\\JWTFileUpload.csproj|c:\\users\\asus\\desktop\\backend app\\jwtfileupload\\jwtfileupload\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{119F3EDB-87F4-4136-A63D-8E06A88BA3DF}|JWTFileUpload\\JWTFileUpload.csproj|solutionrelative:jwtfileupload\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4CD09FC-7590-4528-9EEA-37C42D02C33C}|MvCTest\\MvCTest.csproj|c:\\users\\asus\\desktop\\backend app\\jwtfileupload\\mvctest\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4CD09FC-7590-4528-9EEA-37C42D02C33C}|MvCTest\\MvCTest.csproj|solutionrelative:mvctest\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{119F3EDB-87F4-4136-A63D-8E06A88BA3DF}|JWTFileUpload\\JWTFileUpload.csproj|c:\\users\\asus\\desktop\\backend app\\jwtfileupload\\jwtfileupload\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{119F3EDB-87F4-4136-A63D-8E06A88BA3DF}|JWTFileUpload\\JWTFileUpload.csproj|solutionrelative:jwtfileupload\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{119F3EDB-87F4-4136-A63D-8E06A88BA3DF}|JWTFileUpload\\JWTFileUpload.csproj|c:\\users\\asus\\desktop\\backend app\\jwtfileupload\\jwtfileupload\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{119F3EDB-87F4-4136-A63D-8E06A88BA3DF}|JWTFileUpload\\JWTFileUpload.csproj|solutionrelative:jwtfileupload\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{119F3EDB-87F4-4136-A63D-8E06A88BA3DF}|JWTFileUpload\\JWTFileUpload.csproj|c:\\users\\asus\\desktop\\backend app\\jwtfileupload\\jwtfileupload\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{119F3EDB-87F4-4136-A63D-8E06A88BA3DF}|JWTFileUpload\\JWTFileUpload.csproj|solutionrelative:jwtfileupload\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{119F3EDB-87F4-4136-A63D-8E06A88BA3DF}|JWTFileUpload\\JWTFileUpload.csproj|c:\\users\\asus\\desktop\\backend app\\jwtfileupload\\jwtfileupload\\dtos\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{119F3EDB-87F4-4136-A63D-8E06A88BA3DF}|JWTFileUpload\\JWTFileUpload.csproj|solutionrelative:jwtfileupload\\dtos\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{119F3EDB-87F4-4136-A63D-8E06A88BA3DF}|JWTFileUpload\\JWTFileUpload.csproj|c:\\users\\asus\\desktop\\backend app\\jwtfileupload\\jwtfileupload\\dtos\\bookdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{119F3EDB-87F4-4136-A63D-8E06A88BA3DF}|JWTFileUpload\\JWTFileUpload.csproj|solutionrelative:jwtfileupload\\dtos\\bookdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{119F3EDB-87F4-4136-A63D-8E06A88BA3DF}|JWTFileUpload\\JWTFileUpload.csproj|c:\\users\\asus\\desktop\\backend app\\jwtfileupload\\jwtfileupload\\dtos\\authdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{119F3EDB-87F4-4136-A63D-8E06A88BA3DF}|JWTFileUpload\\JWTFileUpload.csproj|solutionrelative:jwtfileupload\\dtos\\authdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{119F3EDB-87F4-4136-A63D-8E06A88BA3DF}|JWTFileUpload\\JWTFileUpload.csproj|c:\\users\\asus\\desktop\\backend app\\jwtfileupload\\jwtfileupload\\services\\jwttokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{119F3EDB-87F4-4136-A63D-8E06A88BA3DF}|JWTFileUpload\\JWTFileUpload.csproj|solutionrelative:jwtfileupload\\services\\jwttokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{119F3EDB-87F4-4136-A63D-8E06A88BA3DF}|JWTFileUpload\\JWTFileUpload.csproj|c:\\users\\asus\\desktop\\backend app\\jwtfileupload\\jwtfileupload\\services\\inmemorydatastore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{119F3EDB-87F4-4136-A63D-8E06A88BA3DF}|JWTFileUpload\\JWTFileUpload.csproj|solutionrelative:jwtfileupload\\services\\inmemorydatastore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{119F3EDB-87F4-4136-A63D-8E06A88BA3DF}|JWTFileUpload\\JWTFileUpload.csproj|c:\\users\\asus\\desktop\\backend app\\jwtfileupload\\jwtfileupload\\helpers\\filehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{119F3EDB-87F4-4136-A63D-8E06A88BA3DF}|JWTFileUpload\\JWTFileUpload.csproj|solutionrelative:jwtfileupload\\helpers\\filehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{119F3EDB-87F4-4136-A63D-8E06A88BA3DF}|JWTFileUpload\\JWTFileUpload.csproj|c:\\users\\asus\\desktop\\backend app\\jwtfileupload\\jwtfileupload\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{119F3EDB-87F4-4136-A63D-8E06A88BA3DF}|JWTFileUpload\\JWTFileUpload.csproj|solutionrelative:jwtfileupload\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{119F3EDB-87F4-4136-A63D-8E06A88BA3DF}|JWTFileUpload\\JWTFileUpload.csproj|c:\\users\\asus\\desktop\\backend app\\jwtfileupload\\jwtfileupload\\jwtfileupload.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{119F3EDB-87F4-4136-A63D-8E06A88BA3DF}|JWTFileUpload\\JWTFileUpload.csproj|solutionrelative:jwtfileupload\\jwtfileupload.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4CD09FC-7590-4528-9EEA-37C42D02C33C}|MvCTest\\MvCTest.csproj|c:\\users\\asus\\desktop\\backend app\\jwtfileupload\\mvctest\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A4CD09FC-7590-4528-9EEA-37C42D02C33C}|MvCTest\\MvCTest.csproj|solutionrelative:mvctest\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4CD09FC-7590-4528-9EEA-37C42D02C33C}|MvCTest\\MvCTest.csproj|c:\\users\\asus\\desktop\\backend app\\jwtfileupload\\mvctest\\models\\apimodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4CD09FC-7590-4528-9EEA-37C42D02C33C}|MvCTest\\MvCTest.csproj|solutionrelative:mvctest\\models\\apimodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4CD09FC-7590-4528-9EEA-37C42D02C33C}|MvCTest\\MvCTest.csproj|c:\\users\\asus\\desktop\\backend app\\jwtfileupload\\mvctest\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4CD09FC-7590-4528-9EEA-37C42D02C33C}|MvCTest\\MvCTest.csproj|solutionrelative:mvctest\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4CD09FC-7590-4528-9EEA-37C42D02C33C}|MvCTest\\MvCTest.csproj|c:\\users\\asus\\desktop\\backend app\\jwtfileupload\\mvctest\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4CD09FC-7590-4528-9EEA-37C42D02C33C}|MvCTest\\MvCTest.csproj|solutionrelative:mvctest\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4CD09FC-7590-4528-9EEA-37C42D02C33C}|MvCTest\\MvCTest.csproj|c:\\users\\asus\\desktop\\backend app\\jwtfileupload\\mvctest\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A4CD09FC-7590-4528-9EEA-37C42D02C33C}|MvCTest\\MvCTest.csproj|solutionrelative:mvctest\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Backend App\\JWTFileUpload\\MvCTest\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "MvCTest\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Backend App\\JWTFileUpload\\MvCTest\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "MvCTest\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAADwAAAAAAAAAAIBJwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-08T05:55:11.685Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Backend App\\JWTFileUpload\\JWTFileUpload\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "JWTFileUpload\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Backend App\\JWTFileUpload\\JWTFileUpload\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "JWTFileUpload\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T05:31:06.261Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BooksController.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Backend App\\JWTFileUpload\\JWTFileUpload\\Controllers\\BooksController.cs",
+              "RelativeDocumentMoniker": "JWTFileUpload\\Controllers\\BooksController.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Backend App\\JWTFileUpload\\JWTFileUpload\\Controllers\\BooksController.cs",
+              "RelativeToolTip": "JWTFileUpload\\Controllers\\BooksController.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAACoAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T05:30:44.525Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Backend App\\JWTFileUpload\\MvCTest\\Views\\Books\\Create.cshtml",
+              "RelativeDocumentMoniker": "MvCTest\\Views\\Books\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Backend App\\JWTFileUpload\\MvCTest\\Views\\Books\\Create.cshtml",
+              "RelativeToolTip": "MvCTest\\Views\\Books\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-08T05:57:34.51Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Backend App\\JWTFileUpload\\MvCTest\\Views\\Books\\Index.cshtml",
+              "RelativeDocumentMoniker": "MvCTest\\Views\\Books\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Backend App\\JWTFileUpload\\MvCTest\\Views\\Books\\Index.cshtml",
+              "RelativeToolTip": "MvCTest\\Views\\Books\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-08T05:57:26.838Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Backend App\\JWTFileUpload\\MvCTest\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "MvCTest\\Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Backend App\\JWTFileUpload\\MvCTest\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "MvCTest\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-08T05:57:19.102Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Backend App\\JWTFileUpload\\JWTFileUpload\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "JWTFileUpload\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Backend App\\JWTFileUpload\\JWTFileUpload\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "JWTFileUpload\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T05:30:47.935Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Backend App\\JWTFileUpload\\JWTFileUpload\\Program.cs",
+              "RelativeDocumentMoniker": "JWTFileUpload\\Program.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Backend App\\JWTFileUpload\\JWTFileUpload\\Program.cs",
+              "RelativeToolTip": "JWTFileUpload\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T04:30:56.178Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Backend App\\JWTFileUpload\\JWTFileUpload\\appsettings.json",
+              "RelativeDocumentMoniker": "JWTFileUpload\\appsettings.json",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Backend App\\JWTFileUpload\\JWTFileUpload\\appsettings.json",
+              "RelativeToolTip": "JWTFileUpload\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-08T05:30:58.806Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ApiModels.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Backend App\\JWTFileUpload\\MvCTest\\Models\\ApiModels.cs",
+              "RelativeDocumentMoniker": "MvCTest\\Models\\ApiModels.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Backend App\\JWTFileUpload\\MvCTest\\Models\\ApiModels.cs",
+              "RelativeToolTip": "MvCTest\\Models\\ApiModels.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T05:55:48.196Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Backend App\\JWTFileUpload\\MvCTest\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "MvCTest\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Backend App\\JWTFileUpload\\MvCTest\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "MvCTest\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T05:55:56.322Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "BooksController.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Backend App\\JWTFileUpload\\MvCTest\\Controllers\\BooksController.cs",
+              "RelativeDocumentMoniker": "MvCTest\\Controllers\\BooksController.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Backend App\\JWTFileUpload\\MvCTest\\Controllers\\BooksController.cs",
+              "RelativeToolTip": "MvCTest\\Controllers\\BooksController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T05:56:06.775Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CategoriesController.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Backend App\\JWTFileUpload\\JWTFileUpload\\Controllers\\CategoriesController.cs",
+              "RelativeDocumentMoniker": "JWTFileUpload\\Controllers\\CategoriesController.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Backend App\\JWTFileUpload\\JWTFileUpload\\Controllers\\CategoriesController.cs",
+              "RelativeToolTip": "JWTFileUpload\\Controllers\\CategoriesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T05:30:31.524Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Backend App\\JWTFileUpload\\JWTFileUpload\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "JWTFileUpload\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Backend App\\JWTFileUpload\\JWTFileUpload\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "JWTFileUpload\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T05:29:44.276Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Backend App\\JWTFileUpload\\MvCTest\\Program.cs",
+              "RelativeDocumentMoniker": "MvCTest\\Program.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Backend App\\JWTFileUpload\\MvCTest\\Program.cs",
+              "RelativeToolTip": "MvCTest\\Program.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAiwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T05:47:53.863Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Backend App\\JWTFileUpload\\JWTFileUpload\\Models\\Book.cs",
+              "RelativeDocumentMoniker": "JWTFileUpload\\Models\\Book.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Backend App\\JWTFileUpload\\JWTFileUpload\\Models\\Book.cs",
+              "RelativeToolTip": "JWTFileUpload\\Models\\Book.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T05:29:08.916Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ApiResponse.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Backend App\\JWTFileUpload\\JWTFileUpload\\DTOs\\ApiResponse.cs",
+              "RelativeDocumentMoniker": "JWTFileUpload\\DTOs\\ApiResponse.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Backend App\\JWTFileUpload\\JWTFileUpload\\DTOs\\ApiResponse.cs",
+              "RelativeToolTip": "JWTFileUpload\\DTOs\\ApiResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T05:29:12.775Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "BookDtos.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Backend App\\JWTFileUpload\\JWTFileUpload\\DTOs\\BookDtos.cs",
+              "RelativeDocumentMoniker": "JWTFileUpload\\DTOs\\BookDtos.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Backend App\\JWTFileUpload\\JWTFileUpload\\DTOs\\BookDtos.cs",
+              "RelativeToolTip": "JWTFileUpload\\DTOs\\BookDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T05:29:18.446Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AuthDtos.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Backend App\\JWTFileUpload\\JWTFileUpload\\DTOs\\AuthDtos.cs",
+              "RelativeDocumentMoniker": "JWTFileUpload\\DTOs\\AuthDtos.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Backend App\\JWTFileUpload\\JWTFileUpload\\DTOs\\AuthDtos.cs",
+              "RelativeToolTip": "JWTFileUpload\\DTOs\\AuthDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T05:29:22.651Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "JwtTokenService.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Backend App\\JWTFileUpload\\JWTFileUpload\\Services\\JwtTokenService.cs",
+              "RelativeDocumentMoniker": "JWTFileUpload\\Services\\JwtTokenService.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Backend App\\JWTFileUpload\\JWTFileUpload\\Services\\JwtTokenService.cs",
+              "RelativeToolTip": "JWTFileUpload\\Services\\JwtTokenService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T05:29:26.696Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "InMemoryDataStore.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Backend App\\JWTFileUpload\\JWTFileUpload\\Services\\InMemoryDataStore.cs",
+              "RelativeDocumentMoniker": "JWTFileUpload\\Services\\InMemoryDataStore.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Backend App\\JWTFileUpload\\JWTFileUpload\\Services\\InMemoryDataStore.cs",
+              "RelativeToolTip": "JWTFileUpload\\Services\\InMemoryDataStore.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T05:29:32.725Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "FileHelper.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Backend App\\JWTFileUpload\\JWTFileUpload\\Helpers\\FileHelper.cs",
+              "RelativeDocumentMoniker": "JWTFileUpload\\Helpers\\FileHelper.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Backend App\\JWTFileUpload\\JWTFileUpload\\Helpers\\FileHelper.cs",
+              "RelativeToolTip": "JWTFileUpload\\Helpers\\FileHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T05:29:38.573Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Backend App\\JWTFileUpload\\JWTFileUpload\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "JWTFileUpload\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Backend App\\JWTFileUpload\\JWTFileUpload\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "JWTFileUpload\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-08T05:30:52.678Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "JWTFileUpload",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Backend App\\JWTFileUpload\\JWTFileUpload\\JWTFileUpload.csproj",
+              "RelativeDocumentMoniker": "JWTFileUpload\\JWTFileUpload.csproj",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Backend App\\JWTFileUpload\\JWTFileUpload\\JWTFileUpload.csproj",
+              "RelativeToolTip": "JWTFileUpload\\JWTFileUpload.csproj",
+              "ViewState": "AgIAAA4AAAAAAAAAAABBwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-08T05:31:56.926Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Backend App\\JWTFileUpload\\JWTFileUpload\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "JWTFileUpload\\WeatherForecast.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Backend App\\JWTFileUpload\\JWTFileUpload\\WeatherForecast.cs",
+              "RelativeToolTip": "JWTFileUpload\\WeatherForecast.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAIBgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T05:31:09.856Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Backend App\\JWTFileUpload\\JWTFileUpload\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "JWTFileUpload\\Models\\Category.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Backend App\\JWTFileUpload\\JWTFileUpload\\Models\\Category.cs",
+              "RelativeToolTip": "JWTFileUpload\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T05:28:59.418Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
